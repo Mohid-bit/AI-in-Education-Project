@@ -55,13 +55,4 @@ I'll be honest and specific. If something is missing or I can't verify it, I'll 
 A note on your prompt
 The assignment says the prompt must be your own words. It also says your group must save the exact prompt you used and my full response in /ai-evaluation/. Your prompt should include the repo link, the YouTube link, the rubric, and a clear request.
 
-Send me the repo link, the video link, the transcript, and the reflection text. I'll then grade them.
 
-## 4. Evaluation Summary
-
-- **Content & Presentation:** [Score out of 25]
-- **GitHub Collaboration:** [Score out of 25]
-- **AI Evaluation Setup:** [Score out of 25]
-- **Reflection Quality:** [Score out of 25]
-
-**Overall Suggested Grade:** [Score out of 100]
